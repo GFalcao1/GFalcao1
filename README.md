@@ -1,126 +1,111 @@
-<div align="center">
-    <a href="https://www.linkedin.com/in/gabriel-falcao-guimaraes">
-        <img
-            src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"
-            alt="LinkedIn"
-        />
-    </a>
-</div>
-
-<br/>
-
-<div align="center">
-    <h1>Hi, I'm Gabriel </h1>
-    <h3>Software Developer | Backend Engineering & Applied AI</h3>
-</div>
-
-<p align="center">
-I'm a <strong>Software Developer</strong> focused on strengthening my
-<strong>backend engineering, computer science and problem-solving foundations</strong>
-while building production-oriented applications with Python.
-</p>
-
-<p align="center">
-My long-term specialization is at the intersection of
-<strong>Backend Engineering and Applied AI</strong>, including APIs,
-distributed systems, cloud infrastructure, LLM-powered applications,
-RAG and AI agents.
-</p>
-
-<p align="center">
-I value <strong>clean code, testing, observability, system design and engineering trade-offs</strong>
-over simply adding technologies to a stack.
-</p>
-
-<br/>
-
-<div align="center">
-    <h2>⚙️ Current Engineering Focus</h2>
-</div>
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# Hi, I'm Gabriel Falcão
+
+### Software Developer | Backend Engineering & Applied AI
+
+<a href="https://www.linkedin.com/in/gabriel-falcao-guimaraes/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
 </div>
 
-<br/>
+## About Me
 
-<p align="center">
-<strong>
-Problem Solving · Data Structures & Algorithms · Backend Engineering · Software Design
-</strong>
-</p>
+I'm a Software Developer at CONTEG and a Computer Science student based in Brazil.
 
-<br/>
+I work on internal business applications, backend systems, data integration,
+and AI-powered automation for the accounting industry.
+
+My experience comes from identifying real operational problems, designing
+solutions, experimenting with different approaches, and iteratively improving
+software based on technical and business requirements.
+
+I'm particularly interested in the intersection of Backend Engineering,
+Software Architecture, and Applied AI.
+
+## Selected Projects
+
+Most of my professional projects involve internal business systems.
+Their source code is not necessarily publicly available.
+
+| Project | Description | Focus |
+|---|---|---|
+| **Hermes** | Fiscal intelligence platform that evolved from a Streamlit application into a modular system for XML auditing, AI classification, and legislative information retrieval. | Backend, RAG, Applied AI |
+| **Torre Domínio** | Read-only data pipeline designed to integrate a legacy accounting database with PostgreSQL, including snapshot validation and transactional publishing. | Data Engineering, Backend |
+| **[Agent O.S.A.](https://github.com/GFalcao1/agent-osa)** | AI-assisted document management system focused on structured outputs, deterministic execution, human review, and auditability. | Agentic AI, Automation |
+| **PRISMA Intelligence** | Payroll and document-processing platform under development, designed around intelligent extraction, deterministic calculations, and traceability. | Applied AI, Software Design |
+| **Accounting Dashboard** | Internal application designed to improve accounting workflow management and replace spreadsheet-based processes. | Full Stack, Business Automation |
+| **Automated Billing System** | Integration project designed to automate financial workflows and payment reminders through external APIs. | API Integration, Automation |
+
+## Technical Experience
+
+### Backend & Data
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+REST APIs · Data Pipelines · Database Integration · Background Processing
+
+### Applied AI
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+LLM Applications · RAG · Vector Search · Structured Outputs ·
+Local Inference · Document Processing · Human-in-the-Loop Workflows
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+### Engineering & Infrastructure
+
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+Automated Testing · CI/CD · Technical Documentation ·
+Architecture Decisions · Data Security
+
+## Engineering Principles
+
+- Understand the problem before choosing the technology.
+- Favor simplicity over unnecessary architectural complexity.
+- Keep critical business operations deterministic and auditable.
+- Use AI where it provides meaningful value.
+- Validate assumptions through testing and experimentation.
+- Learn from failures and improve systems iteratively.
+- Understand the trade-offs behind engineering decisions.
+
+## Current Learning Focus
+
+I'm continuously strengthening my software engineering foundations
+while expanding my experience with production-oriented systems.
+
+- Python internals and software design
+- Data structures and algorithms
+- Database internals and performance
+- Testing, debugging, and observability
+- System design and distributed systems
+- Cloud infrastructure and AWS
+- LLM evaluation and agentic workflows
+
+---
 
 <div align="center">
-    <h2>Engineering Roadmap</h2>
-</div>
 
-<p align="center">
-Currently progressing through a structured engineering roadmap:
-</p>
-
-<p align="center">
-<strong>
-Python → DSA → PostgreSQL → HTTP & REST → FastAPI → Testing → Docker →
-System Design → Distributed Systems → AWS → Applied AI
-</strong>
-</p>
-
-<br/>
-
-<div align="center">
-    <h3>Currently Learning</h3>
-</div>
-
-<div align="center">
-
-![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/sqlalchemy-%23D71F00.svg?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
-<br/>
-
-<p align="center">
-<strong>
-System Design · Computer Science · Testing · Software Architecture · AWS
-</strong>
-</p>
-
-<br/>
-
-<div align="center">
-    <h2>Applied AI — Long-Term Focus</h2>
-</div>
-
-<p align="center">
-After consolidating my backend and software engineering foundations,
-I'm progressively specializing in production AI systems:
-</p>
-
-<p align="center">
-<strong>
-LLMs → Embeddings → Vector Search → RAG → Evaluation →
-LangChain → LangGraph → AI Agents
-</strong>
-</p>
-
-<br/>
-
-<div align="center">
-    <h3>Future Applied AI Stack</h3>
-</div>
-
-<div align="center">
-
-![LangChain](https://img.shields.io/badge/langchain-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
+**Build. Understand. Validate. Improve.**
 
 </div>
